@@ -4,3 +4,4 @@
 * add: https://atom.io/packages/language-docker
 * add: `go install mvdan.cc/sh/v3/cmd/shfmt@latest`
 * create: cli to update all non-apt software (include easy opt-in update scripts)
+* replace: install method for `bat` from cargo to apt  # Ubuntu 22.04 & symlink from bat to batcat
