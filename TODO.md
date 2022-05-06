@@ -7,3 +7,4 @@
 * replace: install method for `bat` from cargo to apt  # Ubuntu 22.04 & symlink from bat to batcat
 * look into: https://github.com/eth-p/bat-extras#scripts
 * update: `delta` with new install method, https://dandavison.github.io/delta/installation.html
+* look into: https://www.nerdfonts.com, for `starship` pre-reqs
