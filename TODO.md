@@ -8,3 +8,4 @@
 * look into: https://github.com/eth-p/bat-extras#scripts
 * update: `delta` with new install method, https://dandavison.github.io/delta/installation.html
 * look into: https://www.nerdfonts.com, for `starship` pre-reqs
+* replace: "default" terraform install with apt: https://www.terraform.io/downloads
