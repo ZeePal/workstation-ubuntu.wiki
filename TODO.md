@@ -11,3 +11,5 @@
 * update: `tfget` to use apt: `apt download "terraform=$VERSION" && ar p "terraform_${VERSION}_amd64.deb" data.tar.gz |tar xvzf - ./usr/bin/terraform --strip-components 3`
 * add: `alias table="column -t"`
 * add: `--follow` to `~/.ripgreprc`
+* add: `export LESS=-i`
+* update: bat theme to `TwoDark` (`~/.config/bat/config`)
