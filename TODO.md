@@ -14,3 +14,4 @@
 * add: `export LESS=-i`
 * update: bat theme to `TwoDark` (`~/.config/bat/config`)
 * look into: https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager-working-with-install-plugin.html#install-plugin-verify
+* add: "alias" `function jat() { jq . "${1:?}" |bat -l json; }`
