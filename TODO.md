@@ -21,3 +21,5 @@
   * `alias hs="h --save"`
   * `alias hv="h --view"`
   * `alias hr="h --remove"`
+* start a regex library at `~/regex/*`
+  * have `*.v` as verbose and "compile" to non-v with https://stackoverflow.com/a/35641837
