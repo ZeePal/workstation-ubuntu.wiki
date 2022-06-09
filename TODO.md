@@ -23,3 +23,4 @@
   * `alias hr="h --remove"`
 * start a regex library at `~/regex/*`
   * have `.*` as verbose and "compile" to non-hidden/. with https://stackoverflow.com/a/35641837 & jinja2
+* look into: https://github.com/awslabs/awscli-aliases
